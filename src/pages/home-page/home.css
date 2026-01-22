@@ -1,0 +1,168 @@
+/* Swiper Style */
+
+.hero-swiper {
+    height: 600px;
+    position: relative;
+}
+
+.hero-swiper .swiper {
+    height: 100%;
+    background-image: url("/hero-bg.png");
+    background-position: center;
+    background-size: cover;
+}
+
+.hero-swiper .swiper-slide {
+    width: 100%;
+    height: 100%;
+}
+
+
+.hero-swiper .siwper-img img {
+    width: 90%;
+    max-width: 100%;
+    max-height: 100%;
+    text-align: right;
+}
+
+.custom-prev-arrow,
+.custom-next-arrow {
+    z-index: 1000;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: #fff;
+    cursor: pointer;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    border: solid 1px #ED553B;
+    color: #ED553B;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.custom-next-arrow {
+    right: 30px;
+}
+
+.custom-prev-arrow {
+    left: 30px;
+}
+
+@media (max-width:992px) {
+    .custom-next-arrow {
+        right: 15px;
+    }
+
+    .custom-prev-arrow {
+        left: 15px;
+    }
+
+    .hero-swiper .swiper-pagination {
+        left: 50% !important;
+        transform: translateX(-50%);
+    }
+
+    .hero-swiper .swiper-wrapper {
+        padding: 25px 0px;
+    }
+}
+
+
+@media (max-width:620px) {
+    .custom-next-arrow {
+        right: 10px;
+    }
+
+    .custom-prev-arrow {
+        left: 10px;
+    }
+}
+
+
+
+.custom-prev-arrow svg,
+.custom-next-arrow svg {
+    pointer-events: none;
+}
+
+.hero-swiper .swiper-pagination {
+    position: absolute;
+    left: 100px;
+    z-index: 100;
+    bottom: 50px;
+    display: flex;
+    gap: 25px;
+    pointer-events: auto;
+}
+
+.custom-dot {
+    position: relative;
+    display: block;
+    width: 10px;
+    height: 10px;
+    background-color: #BEBEBE;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.custom-dot.swiper-pagination-bullet-active {
+    background-color: #ED553B;
+}
+
+.custom-dot.custom-dot.swiper-pagination-bullet-active::before {
+    position: absolute;
+    content: "";
+    left: 50%;
+    top: 50%;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    border: solid 1px #ED553B;
+    padding: 15px;
+    transform: translate(-50%, -50%);
+}
+
+
+/* /////////////////////////// */
+
+/* Categoires */
+
+.cat-prev-arrow,
+.cat-next-arrow {
+    width: 30px;
+    height: 30px;
+    background-color: #fff !important;
+    border: solid 1px #ddd !important;
+    color: #8d8d8d !important;
+    padding: 15px !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s ease;
+}
+
+.cat-prev-arrow:hover,
+.cat-next-arrow:hover {
+    background-color: #ED553B !important;
+    border: solid 1px #ED553B !important;
+    color: #fff !important;
+}
+
+/* New Books */
+
+.new-books-swiper .swiper-pagination,
+.featuredBook-swiper .swiper-pagination {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 15px;
+    margin-top: 50px;
+}
+
+/* Featured Books */
+.featuredBook-swiper .swiper-wrapper {
+    padding: 20px;
+}

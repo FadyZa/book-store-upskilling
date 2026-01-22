@@ -1,0 +1,22 @@
+.auth-bg {
+    max-height: 500px;
+    width: 100%;
+}
+
+.auth-wrapper .MuiInputBase-input {
+    background-color: #F4F4FF;
+}
+
+
+@media (min-width:992px) {
+    .auth-wrapper {
+        max-height: 100vh;
+        overflow: hidden;
+    }
+
+    .auth-bg {
+        max-height: 100%;
+        width: 100%;
+        object-fit: cover;
+    }
+}

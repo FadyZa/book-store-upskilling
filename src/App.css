@@ -1,0 +1,41 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Inter", sans-serif;
+}
+
+
+body {
+    overflow-x: hidden;
+}
+
+
+.main-btn {
+    background-color: #EF6B4A !important;
+    color: #fff;
+    padding: 10px 20px !important;
+}
+
+.main-outline-btn {
+    padding: 12px 24px !important;
+    color: #393280 !important;
+    border-color: #393280 !important;
+}
+
+.sec-btn {
+    border-color: #6251DD !important;
+    color: #6251DD !important;
+    padding: 10px 20px !important;
+}
+
+.custom-breadcrumb ol {
+    justify-content: center !important;
+    font-size: 20px;
+}
+
+.MuiPagination-ul {
+    justify-content: center;
+}
